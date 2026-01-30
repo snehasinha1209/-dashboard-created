@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #b7acac;
+}
+
+/* Header */
+.header {
+    background: #e33f2d;
+    color: rgb(243, 219, 219);
+    padding: 15px;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu {
+    font-size: 22px;
+}
+
+/* Search */
+.search {
+    padding: 15px;
+    background: #c0392b;
+}
+
+.search input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    text-align: center;
+}
+
+
+/* Dashboard */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    height: 120px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(199, 72, 72, 0.1);
+}
+
+.card img {
+    width: 20px;
+}
+
+.red { background: #c1a8a8; }
+.peach { background: #ac9973; }
+.green { background: #c7d6c7; }
+.blue { background: #bebeca; }
+.purple { background: #cdb6d6; }
